@@ -2,6 +2,8 @@
 
 A modern, premium patient portal dashboard for MediTatva healthcare platform with AI-powered features, glassmorphism design, and comprehensive health management tools.
 
+**Live application:** [meditatva-connect-ai.vercel.app](https://meditatva-connect-ai.vercel.app/)
+
 ---
 
 ## � Deploying to Vercel? Read This First!
